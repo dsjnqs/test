@@ -1,23 +1,23 @@
-# Top 5 Global News — 2026-11-28
+# Top 5 Global News — 2026-11-29
 
-1. [Argentina's bid to stop Falklands oil drilling rejected](https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss)
-   - A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.
-   - Published: Sat, 28 Nov 2026 13:36:36 GMT
+1. [Israeli leadership rivals discuss differences but no more talks planned, reports say](https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss)
+   - Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the "substantial differences" between them.
+   - Published: Sun, 29 Nov 2026 14:47:03 GMT
 
-2. [Two staff killed in Israeli strike on Gaza medical clinic, MSF says](https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss)
-   - The Israeli military says it targeted "Hamas terrorists" in the strike which has been condemned by the World Health Organization.
-   - Published: Sat, 28 Nov 2026 10:34:58 GMT
+2. ['They just kept killing': Ex-president's murder trial to re-open memories of violent drug war](https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss)
+   - It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.
+   - Published: Sat, 28 Nov 2026 23:14:55 GMT
 
-3. [Afghanistan explosion kills 10 students and injures more than 100, official says](https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss)
-   - A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.
-   - Published: Sat, 28 Nov 2026 14:10:01 GMT
+3. [Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty](https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss)
+   - But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.
+   - Published: Sun, 29 Nov 2026 02:17:31 GMT
 
-4. [Spanish PM and rivals rally supporters in final pitch for votes](https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss)
-   - Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of "betrayal".
-   - Published: Fri, 27 Nov 2026 21:55:53 GMT
+4. [Switzerland votes to ease strict arms export rules, exit polls suggest](https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss)
+   - The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.
+   - Published: Sun, 29 Nov 2026 14:09:46 GMT
 
-5. [OpenAI counter-sues Apple over alleged theft of trade secrets](https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss)
-   - The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.
-   - Published: Sat, 28 Nov 2026 11:35:34 GMT
+5. [Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks](https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss)
+   - Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.
+   - Published: Sun, 29 Nov 2026 02:00:28 GMT
 
-_Last updated: 2026-11-28T15:18:42.123706+00:00 UTC_
+_Last updated: 2026-11-29T15:20:41.574979+00:00 UTC_
