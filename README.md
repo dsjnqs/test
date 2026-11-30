@@ -1,23 +1,23 @@
-# Top 5 Global News — 2026-11-29
+# Top 5 Global News — 2026-11-30
 
-1. [Israeli leadership rivals discuss differences but no more talks planned, reports say](https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss)
-   - Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the "substantial differences" between them.
-   - Published: Sun, 29 Nov 2026 14:47:03 GMT
+1. [Spain's right wing seeks coalition as PM resigns as party leader over election loss](https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss)
+   - Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.
+   - Published: Mon, 30 Nov 2026 15:46:43 GMT
 
-2. ['They just kept killing': Ex-president's murder trial to re-open memories of violent drug war](https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss)
-   - It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.
-   - Published: Sat, 28 Nov 2026 23:14:55 GMT
+2. [Court rejects Sarkozy appeal in Libya campaign financing case](https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss)
+   - The former French president was convicted of attempting to secure money from Libya for an election campaign.
+   - Published: Mon, 30 Nov 2026 15:42:06 GMT
 
-3. [Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty](https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss)
-   - But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.
-   - Published: Sun, 29 Nov 2026 02:17:31 GMT
+3. [Pregnant inmate who took police vehicle recaptured in New Mexico](https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss)
+   - Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.
+   - Published: Mon, 30 Nov 2026 12:15:33 GMT
 
-4. [Switzerland votes to ease strict arms export rules, exit polls suggest](https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss)
-   - The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.
-   - Published: Sun, 29 Nov 2026 14:09:46 GMT
+4. [New Israeli government is opportunity for reset, Unrwa chief tells BBC](https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss)
+   - Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.
+   - Published: Mon, 30 Nov 2026 18:41:40 GMT
 
-5. [Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks](https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss)
-   - Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.
-   - Published: Sun, 29 Nov 2026 02:00:28 GMT
+5. [Modi revives bill to dramatically redraw India's political map](https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss)
+   - The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.
+   - Published: Mon, 30 Nov 2026 10:07:27 GMT
 
-_Last updated: 2026-11-29T15:20:41.574979+00:00 UTC_
+_Last updated: 2026-11-30T18:51:04.367227+00:00 UTC_
