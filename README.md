@@ -1,23 +1,23 @@
-# Top 5 Global News — 2026-11-30
+# Top 5 Global News — 2026-12-02
 
-1. [Spain's right wing seeks coalition as PM resigns as party leader over election loss](https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss)
-   - Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.
-   - Published: Mon, 30 Nov 2026 15:46:43 GMT
+1. [Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy](https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss)
+   - The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.
+   - Published: Tue, 01 Dec 2026 21:10:26 GMT
 
-2. [Court rejects Sarkozy appeal in Libya campaign financing case](https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss)
-   - The former French president was convicted of attempting to secure money from Libya for an election campaign.
-   - Published: Mon, 30 Nov 2026 15:42:06 GMT
+2. [Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'](https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss)
+   - Two churches are damaged, one heavily, with attackers leaving graffiti saying "holy war".
+   - Published: Tue, 01 Dec 2026 13:46:27 GMT
 
-3. [Pregnant inmate who took police vehicle recaptured in New Mexico](https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss)
-   - Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.
-   - Published: Mon, 30 Nov 2026 12:15:33 GMT
+3. [Spain's vote-winner vows to govern but not cling to power at all costs](https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss)
+   - The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.
+   - Published: Tue, 01 Dec 2026 15:36:57 GMT
 
-4. [New Israeli government is opportunity for reset, Unrwa chief tells BBC](https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss)
-   - Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.
-   - Published: Mon, 30 Nov 2026 18:41:40 GMT
+4. [UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict](https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss)
+   - Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.
+   - Published: Tue, 01 Dec 2026 17:47:29 GMT
 
-5. [Modi revives bill to dramatically redraw India's political map](https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss)
-   - The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.
-   - Published: Mon, 30 Nov 2026 10:07:27 GMT
+5. [Mass trial of more than 560 alleged gang members begins in El Salvador](https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss)
+   - Many of the defendants have been held for years in prison without charge and without evidence being presented against them.
+   - Published: Tue, 01 Dec 2026 22:32:29 GMT
 
-_Last updated: 2026-11-30T18:51:04.367227+00:00 UTC_
+_Last updated: 2026-12-02T01:50:11.728237+00:00 UTC_
