@@ -1,23 +1,23 @@
-# Top 5 Global News — 2026-12-03
+# Top 5 Global News — 2026-12-04
 
-1. [Rubio warns Ukraine war risks spreading into other countries](https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss)
-   - The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.
-   - Published: Wed, 02 Dec 2026 23:41:16 GMT
+1. [Five killed in explosives accident at Russian nuclear centre, officials say](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)
+   - Officials say there is "no threat to people or the environment" after the incident at a key research facility in Sarov.
+   - Published: Fri, 04 Dec 2026 13:27:11 GMT
 
-2. [Norway ousts Nobel Peace Prize chair in rare move](https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss)
-   - Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.
-   - Published: Thu, 03 Dec 2026 04:17:36 GMT
+2. [Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress](https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss)
+   - The US president called chips "the most powerful weapon in the world" and said Huang must be protected.
+   - Published: Fri, 04 Dec 2026 14:12:33 GMT
 
-3. [German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say](https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss)
-   - Ukraine's President Volodymyr Zelensky describes drone strikes as "absolutely deliberate, brazen and vile Russian terror".
-   - Published: Thu, 03 Dec 2026 00:15:42 GMT
+3. [Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder](https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss)
+   - The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.
+   - Published: Fri, 04 Dec 2026 04:38:48 GMT
 
-4. [South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town](https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss)
-   - Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.
-   - Published: Wed, 02 Dec 2026 14:53:53 GMT
+4. [BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms](https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss)
+   - There has been a backlash against extending the TV licence to cover streaming services.
+   - Published: Fri, 04 Dec 2026 12:00:42 GMT
 
-5. [Confusion as hundreds feared dead in boat incident off Mauritania](https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss)
-   - The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.
-   - Published: Wed, 02 Dec 2026 20:42:41 GMT
+5. [Exiled opposition leader Edmundo González returns to Venezuela](https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss)
+   - He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.
+   - Published: Fri, 04 Dec 2026 04:22:31 GMT
 
-_Last updated: 2026-12-03T06:45:52.209418+00:00 UTC_
+_Last updated: 2026-12-04T14:34:54.980356+00:00 UTC_
