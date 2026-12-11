@@ -1,23 +1,23 @@
-# Top 5 Global News — 2026-12-10
+# Top 5 Global News — 2026-12-11
 
-1. [Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)
-   - The former military chief vowed to "change the course" of the country after replacing Israel's longest-serving prime minister.
-   - Published: Thu, 10 Dec 2026 21:51:00 GMT
+1. [Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)
+   - At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv
+   - Published: Fri, 11 Dec 2026 22:21:56 GMT
 
-2. [Buyer of Princess Diana's $5.8m 'revenge dress' revealed](https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss)
-   - The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.
-   - Published: Thu, 10 Dec 2026 21:05:53 GMT
+2. [Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)
+   - Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.
+   - Published: Fri, 11 Dec 2026 22:08:16 GMT
 
-3. [Ukrainian strike on Russian city of Taganrog kills 14, authorities say](https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss)
-   - Nine people were still missing following the attack on Wednesday, local authorities said.
-   - Published: Thu, 10 Dec 2026 19:23:11 GMT
+3. [Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
+   - The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.
+   - Published: Fri, 11 Dec 2026 20:56:01 GMT
 
-4. [AI firms want Australia to change copyright laws - artists are crying foul](https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss)
-   - Artists fear the changes could weaken copyright laws , tunring the county into "a kind of pariah".
-   - Published: Thu, 10 Dec 2026 19:28:58 GMT
+4. [Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on](https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss)
+   - The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.
+   - Published: Fri, 11 Dec 2026 11:40:39 GMT
 
-5. [Canada has been quietly building its first ever foreign spy service, Carney says](https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss)
-   - Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.
-   - Published: Thu, 10 Dec 2026 18:01:01 GMT
+5. [Eritreans flee to the mountains as military call-up intensifies](https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss)
+   - The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.
+   - Published: Fri, 11 Dec 2026 18:56:18 GMT
 
-_Last updated: 2026-12-10T22:15:02.943739+00:00 UTC_
+_Last updated: 2026-12-11T23:08:02.482941+00:00 UTC_
