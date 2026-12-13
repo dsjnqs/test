@@ -1,23 +1,23 @@
-# Top 5 Global News — 2026-12-12
+# Top 5 Global News — 2026-12-13
 
-1. [Blast at Serbia explosives factory kills 11 and injures more than 1,700](https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss)
-   - The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.
-   - Published: Sat, 12 Dec 2026 21:08:28 GMT
+1. [Serbia explosion death toll rises to 14 as thousands still displaced](https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss)
+   - The cause of the blast in Barič, which injured more than 1,700 people, is still unclear and officials have warned against speculation.
+   - Published: Sun, 13 Dec 2026 20:59:41 GMT
 
-2. ['It's a catastrophe': Moment blast rips through Serbia explosives factory](https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss)
-   - A number of people are dead and hundreds injured, local officials say.
-   - Published: Sat, 12 Dec 2026 11:33:13 GMT
+2. [Smoke rises from site of Serbia blast as cause remains unclear](https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss)
+   - The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.
+   - Published: Sun, 13 Dec 2026 10:38:08 GMT
 
-3. [Serbia explosion survivors describe waking to screams and blasts rocking homes](https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss)
-   - Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.
-   - Published: Sat, 12 Dec 2026 19:36:43 GMT
+3. [What we know about the deadly Serbia factory blast](https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss)
+   - Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 14 people and injured hundreds.
+   - Published: Sun, 13 Dec 2026 20:26:25 GMT
 
-4. [Belgium's prime minister resigns after failed budget negotiations](https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss)
-   - Bart De Wever quits after months of failed negotiations over the country's budget.
-   - Published: Sat, 12 Dec 2026 19:03:04 GMT
+4. [Republicans win last two House seats of midterms following Louisiana runoffs](https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss)
+   - Saturday's vote was triggered after no candidate won a majority in November's midterm elections.
+   - Published: Sun, 13 Dec 2026 11:33:40 GMT
 
-5. [Gaza doctors save baby delivered from mother killed in Israeli air strike](https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss)
-   - The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.
-   - Published: Sat, 12 Dec 2026 12:44:39 GMT
+5. [Canada and India will cut or eliminate most bilateral tariffs, Carney says](https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss)
+   - Leaders for the two countries say they have successfully concluded negotiations on a trade deal.
+   - Published: Sun, 13 Dec 2026 03:36:30 GMT
 
-_Last updated: 2026-12-12T21:53:27.079911+00:00 UTC_
+_Last updated: 2026-12-13T21:10:13.539266+00:00 UTC_
