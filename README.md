@@ -1,23 +1,23 @@
-# Top 5 Global News — 2026-12-15
+# Top 5 Global News — 2026-12-16
 
-1. [Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'](https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss)
-   - Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.
-   - Published: Tue, 15 Dec 2026 00:57:29 GMT
+1. [G20 exposes rifts between Trump and allies on Russia](https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss)
+   - The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.
+   - Published: Wed, 16 Dec 2026 01:44:27 GMT
 
-2. [China earthquake kills 61 as rescuers search for survivors in freezing weather](https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss)
-   - Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.
-   - Published: Mon, 14 Dec 2026 15:03:43 GMT
+2. [Russia and Ukraine begin largest prisoner exchange of the war](https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss)
+   - The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.
+   - Published: Tue, 15 Dec 2026 21:32:38 GMT
 
-3. [Israel's new cabinet approves inquiry into 7 October 2023 attack](https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss)
-   - It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.
-   - Published: Mon, 14 Dec 2026 16:03:02 GMT
+3. [Point at which humans can no longer keep pace with AI has begun, Anthropic says](https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss)
+   - Co-founder Jack Clark says the so-called "singularity" - which has long been predicted by leading figures in AI - is under way.
+   - Published: Tue, 15 Dec 2026 18:02:43 GMT
 
-4. [In the absence of answers, rumours swirl over deadly Serbian explosion](https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss)
-   - Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.
-   - Published: Mon, 14 Dec 2026 17:55:28 GMT
+4. [AfD premier plans office to organise 'remigration' from eastern German state](https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss)
+   - Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.
+   - Published: Tue, 15 Dec 2026 17:02:38 GMT
 
-5. [Russia confirms Christmas and New Year ceasefires in Ukraine](https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss)
-   - If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.
-   - Published: Mon, 14 Dec 2026 16:23:19 GMT
+5. [Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive](https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss)
+   - The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.
+   - Published: Tue, 15 Dec 2026 19:32:53 GMT
 
-_Last updated: 2026-12-15T01:09:44.393253+00:00 UTC_
+_Last updated: 2026-12-16T02:06:37.637683+00:00 UTC_
