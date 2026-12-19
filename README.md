@@ -1,23 +1,23 @@
-# Top 5 Global News — 2026-12-18
+# Top 5 Global News — 2026-12-19
 
-1. [Trump says he has 'nothing to hide' after Congress overrides Epstein files veto](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
-   - The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal "attack".
-   - Published: Fri, 18 Dec 2026 10:44:25 GMT
+1. [Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO](https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss)
+   - Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.
+   - Published: Fri, 18 Dec 2026 23:54:54 GMT
 
-2. [Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says](https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss)
-   - The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.
-   - Published: Fri, 18 Dec 2026 08:22:27 GMT
+2. [Chinese premiere of Dune: Part Three cancelled](https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss)
+   - Cinemas in several Chinese cities have also pulled advance screenings.
+   - Published: Sat, 19 Dec 2026 08:04:25 GMT
 
-3. [Ukraine strikes Russian bridge to Crimea, Moscow-installed official says](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss)
-   - Train services were temporarily suspended following the strikes but the extent of the damage is unclear.
-   - Published: Fri, 18 Dec 2026 10:55:10 GMT
+3. [US says thousands of Somali refugees could be deported](https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss)
+   - The State Department claims Somali refugees present a "persistent terrorist threat" to the US.
+   - Published: Sat, 19 Dec 2026 07:27:23 GMT
 
-4. [Luigi Mangione faces up to life in prison at Friday sentencing](https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss)
-   - The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.
-   - Published: Fri, 18 Dec 2026 03:13:59 GMT
+4. [Ukraine strikes Russian bridge to Crimea, Russia says](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss)
+   - Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.
+   - Published: Sat, 19 Dec 2026 05:13:33 GMT
 
-5. [At least 14 migrants dead as dinghy hits rocks off Italian island](https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss)
-   - Eight of them were women and six were children. A further 32 people were rescued, while several others remain missing.
-   - Published: Fri, 18 Dec 2026 11:57:00 GMT
+5. ['Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony](https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss)
+   - The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.
+   - Published: Sat, 19 Dec 2026 00:33:50 GMT
 
-_Last updated: 2026-12-18T12:20:40.709317+00:00 UTC_
+_Last updated: 2026-12-19T11:44:46.467705+00:00 UTC_
