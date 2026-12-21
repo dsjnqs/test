@@ -1,23 +1,23 @@
-# Top 5 Global News — 2026-12-20
+# Top 5 Global News — 2026-12-21
 
-1. [Eisenkot says government 'will not surrender' as Israel protests turn violent](https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss)
-   - Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.
-   - Published: Sun, 20 Dec 2026 11:14:22 GMT
+1. [China threatens measures against US laws to restrict AI chip exports](https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss)
+   - It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.
+   - Published: Mon, 21 Dec 2026 14:30:59 GMT
 
-2. [Serbia seeks international help to investigate factory explosion](https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss)
-   - Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.
-   - Published: Sun, 20 Dec 2026 02:00:53 GMT
+2. [Four Seasons singer Frankie Valli dies aged 92](https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss)
+   - The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.
+   - Published: Mon, 21 Dec 2026 13:26:08 GMT
 
-3. [Jordan executes three men over deadly church shooting](https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss)
-   - They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.
-   - Published: Sun, 20 Dec 2026 11:32:25 GMT
+3. [European investigators to help Serbia establish cause of deadly explosion](https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss)
+   - A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.
+   - Published: Mon, 21 Dec 2026 13:08:30 GMT
 
-4. [Vance calls out hecklers as he's booed at conservative conference](https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss)
-   - The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.
-   - Published: Sun, 20 Dec 2026 04:15:07 GMT
+4. [Ukraine says strikes on Putin's Crimean Bridge halted rail traffic](https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss)
+   - Services across the bridge have been suspended as officials inspect the structure for damage.
+   - Published: Mon, 21 Dec 2026 09:41:29 GMT
 
-5. [Australia's Home Affairs department hit in latest wave of cyber-attacks](https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss)
-   - A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.
-   - Published: Sun, 20 Dec 2026 05:26:43 GMT
+5. [Drug-carrying drones leave India's Punjab gripped by fear and addiction](https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss)
+   - As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.
+   - Published: Mon, 21 Dec 2026 00:12:22 GMT
 
-_Last updated: 2026-12-20T11:52:23.070167+00:00 UTC_
+_Last updated: 2026-12-21T14:44:11.898868+00:00 UTC_
