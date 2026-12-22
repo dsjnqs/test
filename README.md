@@ -1,23 +1,23 @@
-# Top 5 Global News — 2026-12-21
+# Top 5 Global News — 2026-12-22
 
-1. [China threatens measures against US laws to restrict AI chip exports](https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss)
-   - It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.
-   - Published: Mon, 21 Dec 2026 14:30:59 GMT
+1. [Serbia blast death toll rises to 20 as Russia continues to deny involvement](https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss)
+   - Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are "baseless".
+   - Published: Tue, 22 Dec 2026 12:57:35 GMT
 
-2. [Four Seasons singer Frankie Valli dies aged 92](https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss)
-   - The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.
-   - Published: Mon, 21 Dec 2026 13:26:08 GMT
+2. [US Congress passes AI chip export restrictions in wake of Nvidia scandal](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)
+   - China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
+   - Published: Tue, 22 Dec 2026 12:47:12 GMT
 
-3. [European investigators to help Serbia establish cause of deadly explosion](https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss)
-   - A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.
-   - Published: Mon, 21 Dec 2026 13:08:30 GMT
+3. ['They want to traumatise a generation': Iranians tell of escalating torture and executions](https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss)
+   - Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.
+   - Published: Tue, 22 Dec 2026 06:00:17 GMT
 
-4. [Ukraine says strikes on Putin's Crimean Bridge halted rail traffic](https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss)
-   - Services across the bridge have been suspended as officials inspect the structure for damage.
-   - Published: Mon, 21 Dec 2026 09:41:29 GMT
+4. [New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda](https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss)
+   - Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
+   - Published: Tue, 22 Dec 2026 12:11:00 GMT
 
-5. [Drug-carrying drones leave India's Punjab gripped by fear and addiction](https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss)
-   - As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.
-   - Published: Mon, 21 Dec 2026 00:12:22 GMT
+5. [Iran blames US for deadly drone strike in Iraq](https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss)
+   - The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.
+   - Published: Tue, 22 Dec 2026 12:47:13 GMT
 
-_Last updated: 2026-12-21T14:44:11.898868+00:00 UTC_
+_Last updated: 2026-12-22T13:45:51.688305+00:00 UTC_
