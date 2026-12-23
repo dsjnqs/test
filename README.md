@@ -1,23 +1,23 @@
-# Top 5 Global News — 2026-12-22
+# Top 5 Global News — 2026-12-23
 
-1. [Serbia blast death toll rises to 20 as Russia continues to deny involvement](https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss)
-   - Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are "baseless".
-   - Published: Tue, 22 Dec 2026 12:57:35 GMT
+1. [Trump confirms deal to sell historic property near White House to his library foundation](https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss)
+   - Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.
+   - Published: Wed, 23 Dec 2026 10:54:54 GMT
 
-2. [US Congress passes AI chip export restrictions in wake of Nvidia scandal](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)
-   - China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.
-   - Published: Tue, 22 Dec 2026 12:47:12 GMT
+2. [No immediate plan for further military action in Iran, says Trump after Eisenkot meeting](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss)
+   - In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
+   - Published: Wed, 23 Dec 2026 10:59:03 GMT
 
-3. ['They want to traumatise a generation': Iranians tell of escalating torture and executions](https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss)
-   - Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.
-   - Published: Tue, 22 Dec 2026 06:00:17 GMT
+3. [Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire](https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss)
+   - Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
+   - Published: Wed, 23 Dec 2026 13:01:38 GMT
 
-4. [New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda](https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss)
-   - Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.
-   - Published: Tue, 22 Dec 2026 12:11:00 GMT
+4. [Serbia's student movement finally agrees choice for PM two months after ousting Vučić](https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss)
+   - As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.
+   - Published: Wed, 23 Dec 2026 08:03:46 GMT
 
-5. [Iran blames US for deadly drone strike in Iraq](https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss)
-   - The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.
-   - Published: Tue, 22 Dec 2026 12:47:13 GMT
+5. [Dozens killed in second deadly mudslide in Peru in a week](https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss)
+   - The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.
+   - Published: Wed, 23 Dec 2026 10:18:51 GMT
 
-_Last updated: 2026-12-22T13:45:51.688305+00:00 UTC_
+_Last updated: 2026-12-23T13:27:30.985268+00:00 UTC_
