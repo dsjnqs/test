@@ -1,23 +1,23 @@
-# Top 5 Global News — 2026-12-23
+# Top 5 Global News — 2026-12-24
 
-1. [Trump confirms deal to sell historic property near White House to his library foundation](https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss)
-   - Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.
-   - Published: Wed, 23 Dec 2026 10:54:54 GMT
+1. [Ukraine and European allies call for 48-hour truce to extend into January](https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss)
+   - Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.
+   - Published: Thu, 24 Dec 2026 13:27:00 GMT
 
-2. [No immediate plan for further military action in Iran, says Trump after Eisenkot meeting](https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss)
-   - In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".
-   - Published: Wed, 23 Dec 2026 10:59:03 GMT
+2. [US and China agree to extend trade truce by six months](https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss)
+   - The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
+   - Published: Thu, 24 Dec 2026 04:50:47 GMT
 
-3. [Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire](https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss)
-   - Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.
-   - Published: Wed, 23 Dec 2026 13:01:38 GMT
+3. [Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare](https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss)
+   - In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
+   - Published: Thu, 24 Dec 2026 12:52:12 GMT
 
-4. [Serbia's student movement finally agrees choice for PM two months after ousting Vučić](https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss)
-   - As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.
-   - Published: Wed, 23 Dec 2026 08:03:46 GMT
+4. [Sale of Meta smart glasses banned in Netherlands](https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss)
+   - Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
+   - Published: Thu, 24 Dec 2026 12:32:00 GMT
 
-5. [Dozens killed in second deadly mudslide in Peru in a week](https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss)
-   - The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.
-   - Published: Wed, 23 Dec 2026 10:18:51 GMT
+5. [A stormy Christmas Eve and more travel disruption ahead for millions of Americans](https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss)
+   - The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.
+   - Published: Thu, 24 Dec 2026 11:15:33 GMT
 
-_Last updated: 2026-12-23T13:27:30.985268+00:00 UTC_
+_Last updated: 2026-12-24T13:34:33.548460+00:00 UTC_
