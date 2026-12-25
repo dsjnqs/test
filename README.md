@@ -1,23 +1,23 @@
-# Top 5 Global News — 2026-12-24
+# Top 5 Global News — 2026-12-25
 
-1. [Ukraine and European allies call for 48-hour truce to extend into January](https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss)
-   - Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.
-   - Published: Thu, 24 Dec 2026 13:27:00 GMT
+1. [Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it](https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss)
+   - Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.
+   - Published: Fri, 25 Dec 2026 13:03:48 GMT
 
-2. [US and China agree to extend trade truce by six months](https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss)
-   - The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.
-   - Published: Thu, 24 Dec 2026 04:50:47 GMT
+2. ['We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins](https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss)
+   - Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.
+   - Published: Thu, 24 Dec 2026 20:56:02 GMT
 
-3. [Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare](https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss)
-   - In a statement, the company justified its decision by claiming Ukraine had engaged in "extensive" unauthorised drone activity.
-   - Published: Thu, 24 Dec 2026 12:52:12 GMT
+3. [Christmas Eve storms bring flight chaos and flood warnings to US](https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss)
+   - Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
+   - Published: Fri, 25 Dec 2026 01:21:15 GMT
 
-4. [Sale of Meta smart glasses banned in Netherlands](https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss)
-   - Meta said it would appeal, saying the decision was based on "an incorrect assessment" of its products and privacy protections.
-   - Published: Thu, 24 Dec 2026 12:32:00 GMT
+4. [At least 19 people killed in suicide bombing at Pakistan funeral](https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss)
+   - Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
+   - Published: Thu, 24 Dec 2026 15:31:12 GMT
 
-5. [A stormy Christmas Eve and more travel disruption ahead for millions of Americans](https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss)
-   - The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.
-   - Published: Thu, 24 Dec 2026 11:15:33 GMT
+5. [Demand for cash jumps in Canada after cyber-attack warning](https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss)
+   - Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.
+   - Published: Thu, 24 Dec 2026 19:16:27 GMT
 
-_Last updated: 2026-12-24T13:34:33.548460+00:00 UTC_
+_Last updated: 2026-12-25T13:25:49.908363+00:00 UTC_
