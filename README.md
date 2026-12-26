@@ -1,23 +1,23 @@
-# Top 5 Global News — 2026-12-25
+# Top 5 Global News — 2026-12-26
 
-1. [Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it](https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss)
-   - Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.
-   - Published: Fri, 25 Dec 2026 13:03:48 GMT
+1. [Russia resumes strikes across Ukraine after ceasefire ends](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)
+   - One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.
+   - Published: Sat, 26 Dec 2026 09:35:19 GMT
 
-2. ['We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins](https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss)
-   - Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.
-   - Published: Thu, 24 Dec 2026 20:56:02 GMT
+2. [Boko Haram kills 56 Chad soldiers near Niger border, army says](https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss)
+   - The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.
+   - Published: Sat, 26 Dec 2026 08:34:20 GMT
 
-3. [Christmas Eve storms bring flight chaos and flood warnings to US](https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss)
-   - Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.
-   - Published: Fri, 25 Dec 2026 01:21:15 GMT
+3. [Japan's defence minister admits failures over soldier's death](https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss)
+   - The case of a young soldier allegedly beaten to death during a training session has shocked Japan.
+   - Published: Sat, 26 Dec 2026 05:10:00 GMT
 
-4. [At least 19 people killed in suicide bombing at Pakistan funeral](https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss)
-   - Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.
-   - Published: Thu, 24 Dec 2026 15:31:12 GMT
+4. [US storms leave thousands without power and travel disrupted on Christmas Day](https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss)
+   - The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.
+   - Published: Fri, 25 Dec 2026 21:15:05 GMT
 
-5. [Demand for cash jumps in Canada after cyber-attack warning](https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss)
-   - Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.
-   - Published: Thu, 24 Dec 2026 19:16:27 GMT
+5. [As Bangladesh's ousted leader says she'll return any minute, people fear violence](https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss)
+   - Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.
+   - Published: Fri, 25 Dec 2026 00:22:28 GMT
 
-_Last updated: 2026-12-25T13:25:49.908363+00:00 UTC_
+_Last updated: 2026-12-26T12:43:45.357255+00:00 UTC_
