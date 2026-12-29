@@ -1,23 +1,23 @@
-# Top 5 Global News — 2026-12-28
+# Top 5 Global News — 2026-12-29
 
-1. [Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh](https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss)
-   - Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.
-   - Published: Mon, 28 Dec 2026 10:58:53 GMT
+1. [Democrats push war powers measure after Trump's strikes on Cuba](https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss)
+   - Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.
+   - Published: Tue, 29 Dec 2026 01:41:10 GMT
 
-2. [Trump says he will not sign bill that puts tight limits on AI chip exports](https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss)
-   - Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.
-   - Published: Mon, 28 Dec 2026 08:29:23 GMT
+2. [Hasina's foiled homecoming tests India's gamble on Bangladesh](https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss)
+   - Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
+   - Published: Tue, 29 Dec 2026 00:02:30 GMT
 
-3. [Singapore becomes first country to charge Megaspeed in Nvidia chip scandal](https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss)
-   - The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.
-   - Published: Mon, 28 Dec 2026 03:37:58 GMT
+3. [Putin admits Russian cruise missile entered Finnish airspace](https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss)
+   - The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
+   - Published: Mon, 28 Dec 2026 20:03:17 GMT
 
-4. [Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles](https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss)
-   - Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.
-   - Published: Sun, 27 Dec 2026 23:05:52 GMT
+4. [Pope welcomes Chow Chow puppy Max to Vatican](https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss)
+   - The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.
+   - Published: Tue, 29 Dec 2026 11:19:52 GMT
 
-5. [Serbia's student-led movement declares victory in presidential election](https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss)
-   - Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.
-   - Published: Mon, 28 Dec 2026 03:10:33 GMT
+5. [Ukrainian pilot among four killed in plane crash near Nigerian airport](https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss)
+   - One survivor was recovered after the plane came down on Monday, authorities say.
+   - Published: Tue, 29 Dec 2026 13:52:30 GMT
 
-_Last updated: 2026-12-28T16:00:09.455338+00:00 UTC_
+_Last updated: 2026-12-29T14:48:00.041093+00:00 UTC_
