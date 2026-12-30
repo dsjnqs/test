@@ -1,23 +1,23 @@
-# Top 5 Global News — 2026-12-29
+# Top 5 Global News — 2026-12-30
 
-1. [Democrats push war powers measure after Trump's strikes on Cuba](https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss)
-   - Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.
-   - Published: Tue, 29 Dec 2026 01:41:10 GMT
+1. [Trump says US talking to Cuba 'on daily basis' after strikes](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)
+   - The attack has drawn international criticism, with UN chief Guterres saying it was in "violation of international law".
+   - Published: Wed, 30 Dec 2026 07:34:28 GMT
 
-2. [Hasina's foiled homecoming tests India's gamble on Bangladesh](https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss)
-   - Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.
-   - Published: Tue, 29 Dec 2026 00:02:30 GMT
+2. [Cubans tell of anxiety and fears over what could follow US strikes](https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss)
+   - The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.
+   - Published: Tue, 29 Dec 2026 21:34:32 GMT
 
-3. [Putin admits Russian cruise missile entered Finnish airspace](https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss)
-   - The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.
-   - Published: Mon, 28 Dec 2026 20:03:17 GMT
+3. [Russia and Ukraine carry out deadly strikes ahead of new year ceasefire](https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss)
+   - The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.
+   - Published: Wed, 30 Dec 2026 13:14:06 GMT
 
-4. [Pope welcomes Chow Chow puppy Max to Vatican](https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss)
-   - The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.
-   - Published: Tue, 29 Dec 2026 11:19:52 GMT
+4. [Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'](https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss)
+   - Kering told media outlets the comments "do not reflect the substance or spirit of the discussion".
+   - Published: Wed, 30 Dec 2026 13:27:36 GMT
 
-5. [Ukrainian pilot among four killed in plane crash near Nigerian airport](https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss)
-   - One survivor was recovered after the plane came down on Monday, authorities say.
-   - Published: Tue, 29 Dec 2026 13:52:30 GMT
+5. [Google says cutting-edge AI code stolen in Christmas hack](https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss)
+   - The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.
+   - Published: Wed, 30 Dec 2026 10:47:35 GMT
 
-_Last updated: 2026-12-29T14:48:00.041093+00:00 UTC_
+_Last updated: 2026-12-30T13:55:52.053489+00:00 UTC_
